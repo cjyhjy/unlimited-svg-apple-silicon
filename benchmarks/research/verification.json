@@ -1,0 +1,25 @@
+{
+  "project_mlx_env": {
+    "command": "SVG_INTEGRATION=1 .venv-native/bin/python -m pytest -q",
+    "passed": 12,
+    "skipped": 1
+  },
+  "project_pytorch_env": {
+    "command": ".venv-mps/bin/python -m pytest -q",
+    "passed": 8,
+    "skipped": 3
+  },
+  "mlx_vlm_patch": {
+    "command": ".venv-native/bin/python scripts/validation.py contributions",
+    "selected_passed": 12,
+    "deselected": 624
+  },
+  "source_assets": {
+    "input_digests": 8,
+    "svg_digest_and_render": 24,
+    "int8_optimized_token_comparisons": 8,
+    "sustained_30000_runs": 2,
+    "bf16_optimized_token_comparisons": 8,
+    "upstream_logo_truncation_digest": 1
+  }
+}

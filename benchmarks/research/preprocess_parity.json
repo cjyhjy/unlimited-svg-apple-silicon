@@ -1,0 +1,13 @@
+{
+  "prompt_tokens_equal": 1060,
+  "max_abs_pixel_error": {
+    "architecture.png": 0.0,
+    "chart.png": 0.0,
+    "flow.png": 0.0,
+    "geometry.png": 0.0,
+    "interface.png": 0.0,
+    "logo.png": 0.0,
+    "natural.png": 0.0,
+    "text.png": 0.0
+  }
+}

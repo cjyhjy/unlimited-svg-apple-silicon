@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unlimited-svg-apple"
+version = "0.1.0"
+license = "MIT"
+license-files = ["LICENSE", "licenses/*.txt"]
+description = "Reproducible native MLX and PyTorch inference for Baidu Unlimited-SVG"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pillow", "tokenizers", "resvg-py"]
+
+[project.optional-dependencies]
+mlx = ["mlx"]
+torch = ["torch", "torchvision", "transformers==4.46.3", "accelerate", "einops", "addict", "easydict", "safetensors"]
+test = ["pytest"]
+
+[project.scripts]
+unlimited-svg = "unlimited_svg.run:main"
+
+[tool.setuptools.packages.find]
+include = ["unlimited_svg*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

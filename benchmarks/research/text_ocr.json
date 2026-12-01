@@ -1,0 +1,34 @@
+{
+  "benchmarks\/fixtures\/text.png" : [
+    "图像与向量",
+    "SVG 2026"
+  ],
+  "runs\/mlx-bf16\/text\/render.png" : [
+    "图与量",
+    "SVG 2026"
+  ],
+  "runs\/mlx-fp16\/text\/render.png" : [
+    "图俊与向量",
+    "SVG 2026"
+  ],
+  "runs\/mps-bf16\/text\/render.png" : [
+    "图像与向量",
+    "SVG 2026"
+  ],
+  "runs\/native-int4-experts\/text\/render.png" : [
+    "图儀与向量",
+    "SVG 2026"
+  ],
+  "runs\/native-int4\/text\/render.png" : [
+    "图後套回",
+    "SVG 2026"
+  ],
+  "runs\/native-int8\/text\/render.png" : [
+    "图像与向量",
+    "SVG 2026"
+  ],
+  "runs\/profile-int8\/text\/render.png" : [
+    "图像与向量",
+    "SVG 2026"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "machdep.cpu.brand_string": "Apple M5 Pro",
+  "hw.memsize": "51539607552",
+  "hw.ncpu": "15",
+  "macos": "26.5.1",
+  "python": "3.11.16",
+  "metal": {
+    "resource_limit": 499000,
+    "max_buffer_length": 30150672384,
+    "architecture": "applegpu_g17s",
+    "memory_size": 51539607552,
+    "max_recommended_working_set_size": 40200896512,
+    "device_name": "Apple M5 Pro"
+  },
+  "mlx": "0.32.5"
+}

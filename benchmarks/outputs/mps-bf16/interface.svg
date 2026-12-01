@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <g id="completion-check" fill="none" stroke="#00cc3b" stroke-width="2">
+      <circle cx="0" cy="216" r="12"/>
+      <path d="M-5 216-1 220 5 212" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g id="background">
+    <path fill="#eaf0f4" d="M0 216H1024V808H0Z"/>
+  </g>
+  <g id="section-panel">
+    <rect x="51" y="396" width="922" height="327" rx="17" fill="#fff"/>
+  </g>
+  <g id="section-heading" font-size="22">
+    <text x="51" y="351" fill="#252525" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700">Run history</text>
+  </g>
+  <g id="refresh-button" font-size="22">
+    <rect x="833" y="298" width="138" height="52" rx="13" fill="#d9dee1"/>
+    <text x="857" y="340" fill="#252525" font-family="Arial, Helvetica, sans-serif" font-size="27" letter-spacing="1">Refresh</text>
+  </g>
+  <g id="column-headings" fill="#252525" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="middle">
+    <text x="160" y="450">Experiment</text>
+    <text x="500" y="450">Duration</text>
+    <text x="728" y="450">Status</text>
+  </g>
+  <g id="table-divider">
+    <path d="M91 498H933" fill="none" stroke="#d9d9d9" stroke-width="1"/>
+  </g>
+  <g id="experiment-names" fill="#252525" font-family="Arial, Helvetica, sans-serif" font-size="27">
+    <text x="91" y="555">Image encoder</text>
+    <text x="91" y="616">Decoder baseline</text>
+    <text x="91" y="678">Precision check</text>
+  </g>
+  <g id="duration-settings" fill="#252525" font-family="Arial, Helvetica, sans-serif" font-size="27">
+    <text x="444" y="555">2.8 s</text>
+    <text x="444" y="616">6.1 s</text>
+    <text x="444" y="678">4.3 s</text>
+  </g>
+  <g id="completion-status" font-size="22">
+    <use href="#completion-check" x="712" y="332"/>
+    <use href="#completion-check" x="712" y="388"/>
+    <use href="#completion-check" x="712" y="452"/>
+    <g fill="#00cc3b" font-family="Arial, Helvetica, sans-serif" font-size="27">
+      <text x="742" y="555">Complete</text>
+      <text x="742" y="616">Complete</text>
+      <text x="742" y="678">Complete</text>
+    </g>
+  </g>
+</svg>

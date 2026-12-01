@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path d="M0 237H1024V787H0Z" fill="#ffffff"/>
+  </g>
+  <g id="encoder-output-connectors" fill="#3c6680">
+    <path d="M287 500H360V494L375 502 360 510V504H287Z"/>
+    <path d="M626 500H700V494L715 502 700 510V504H626Z"/>
+  </g>
+  <g id="residual-connector">
+    <path d="M501 548H505V648H838V550H841V651H501Z" fill="#718690"/>
+  </g>
+  <g id="image-input">
+    <path d="M68 401H260C270 401 277 409 277 419V503C277 513 270 521 260 521H68C58 521 51 513 51 503V419C51 409 58 401 68 401Z" fill="#e6f1f4" stroke="#1c3f50" stroke-width="3"/>
+  </g>
+  <g id="encoder">
+    <path d="M400 401H602C612 401 620 409 620 419V503C620 513 612 521 602 521H400C390 521 383 513 383 503V419C383 409 390 401 400 401Z" fill="#f9e9c7" stroke="#1c3f50" stroke-width="3"/>
+  </g>
+  <g id="token-output">
+    <path d="M743 401H936C946 401 953 409 953 419V503C953 513 946 521 936 521H743C733 521 726 513 726 503V419C726 409 733 401 743 401Z" fill="#e3f2e7" stroke="#1c3f50" stroke-width="3"/>
+  </g>
+  <g id="text" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="23">
+    <text x="448" y="401" text-anchor="middle" font-size="42" fill="#1c3f50" data-ocr="Visual token encoder">Visual token encoder</text>
+    <text x="139" y="488" text-anchor="middle" font-size="38" fill="#1c3f50" data-ocr="Image">Image</text>
+    <text x="501" y="488" text-anchor="middle" font-size="38" fill="#1c3f50" data-ocr="Encoder">Encoder</text>
+    <text x="815" y="488" text-anchor="middle" font-size="38" fill="#1c3f50" data-ocr="Tokens">Tokens</text>
+    <text x="622" y="670" text-anchor="middle" font-size="28" fill="#1c3f50" data-ocr="residual">residual</text>
+  </g>
+</svg>

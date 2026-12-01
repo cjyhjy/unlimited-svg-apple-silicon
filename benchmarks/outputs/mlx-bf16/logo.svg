@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#ffffff" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="rounded-tile">
+    <path fill="#183c4c" d="M304 128H720C820 128 898 206 898 304V720C898 820 820 898 720 898H304C206 898 128 820 128 720V304C128 206 206 128 304 128Z"/>
+  </g>
+  <g id="upward-chevron">
+    <path fill="#f3bf5c" d="M230 672 496 268 762 672H608L496 486 374 672Z"/>
+  </g>
+</svg>

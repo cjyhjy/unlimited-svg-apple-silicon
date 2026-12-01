@@ -1,0 +1,13 @@
+.venv*/
+.cache/
+.uv-cache/
+/upstream/
+models/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+runs/
+.DS_Store
+build/
+.ruff_cache/
+dist/

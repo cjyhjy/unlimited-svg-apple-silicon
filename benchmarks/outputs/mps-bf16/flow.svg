@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path d="M0 192H1024V832H0Z" fill="#ffffff"/>
+  </g>
+  <g id="title" font-size="26">
+    <text x="43" y="265" fill="#1c3040" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="400" data-ocr="Sample review">Sample review</text>
+  </g>
+  <g id="flow-arrows" fill="#3d6680">
+    <path d="M283 471H354V465L368 473 354 481V475H283Z"/>
+    <path d="M614 471H686V465L700 473 686 481V475H614Z"/>
+  </g>
+  <g id="process-boxes" fill="#e7f4ee" stroke="#2c7b65" stroke-width="4">
+    <path d="M85 401H245C265 401 280 417 280 436V500C280 520 265 535 245 535H85C65 535 50 520 50 500V436C50 417 65 401 85 401Z"/>
+    <path d="M404 401H564C584 401 599 417 599 436V500C599 520 584 535 564 535H404C384 535 369 520 369 500V436C369 417 384 401 404 401Z"/>
+    <path d="M724 401H884C904 401 919 417 919 436V500C919 520 904 535 884 535H724C704 535 689 520 689 500V436C689 417 704 401 724 401Z"/>
+  </g>
+  <g id="process-labels" fill="#1c3040" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="middle">
+    <text x="138" y="485" data-ocr="Read">Read</text>
+    <text x="482" y="485" data-ocr="Check">Check</text>
+    <text x="804" y="485" data-ocr="Export">Export</text>
+  </g>
+</svg>

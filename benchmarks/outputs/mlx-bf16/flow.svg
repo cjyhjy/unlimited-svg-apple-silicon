@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path d="M0 192H1024V832H0Z" fill="#ffffff"/>
+  </g>
+  <g id="title" font-size="26">
+    <text x="43" y="265" fill="#1c3040" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="400" data-ocr="Sample review">Sample review</text>
+  </g>
+  <g id="flow-arrows" fill="#3d6680">
+    <path d="M283 477H354V471L370 479 354 488V482H283Z"/>
+    <path d="M614 477H686V471L702 479 686 488V482H614Z"/>
+  </g>
+  <g id="process-stages" fill="#e7f4ee" stroke="#2c7b65" stroke-width="4">
+    <path d="M85 427H245C264 427 280 442 280 461V502C280 521 264 537 245 537H85C66 537 50 521 50 502V461C50 442 66 427 85 427Z"/>
+    <path d="M415 427H576C595 427 611 442 611 461V502C611 521 595 537 576 537H415C396 537 381 521 381 502V461C381 442 396 427 415 427Z"/>
+    <path d="M747 427H907C926 427 942 442 942 461V502C942 521 926 537 907 537H747C728 537 712 521 712 502V461C712 442 728 427 747 427Z"/>
+  </g>
+  <g id="stage-labels" fill="#1c3040" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="middle">
+    <text x="140" y="486" data-ocr="Read">Read</text>
+    <text x="478" y="486" data-ocr="Check">Check</text>
+    <text x="802" y="486" data-ocr="Export">Export</text>
+  </g>
+</svg>

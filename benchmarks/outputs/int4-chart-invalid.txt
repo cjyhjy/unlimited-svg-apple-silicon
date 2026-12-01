@@ -1,0 +1,439 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <circle id="data-point" r="4" fill="currentColor" stroke="currentColor" cy="171" stroke-width="1"/>
+  </defs>
+
+  <g id="background">
+    <path d="M0 171H1024V853H0Z" fill="#fff"/>
+  </g>
+
+  <g id="grid" fill="none" stroke="#d8e0e5" stroke-width="1">
+    <path d="M92 316H983"/>
+    <path d="M92 394H983"/>
+    <path d="M92 470H983"/>
+    <path d="M92 547H983"/>
+    <path d="M92 624H983"/>
+    <path d="M92 700H983"/>
+  </g>
+
+  <g id="series-a" color="#1f77b4" stroke="#1f77b4" font-size="23">
+    <g id="series-a-series">
+      <polyline fill="none" points="97 552 126 585 139 564 152 592 170 552 197 525 211 560 225 555 241 561 267 572 282 564 295 604 312 606 325 622 339 629 355 629 369 613 382 585 396 599 413 560 439 512 455 469 469 451 483 451 499 430 515 425 531 403 545 416 561 425 577 455 592 455 606 488 622 481 638 481 653 502 667 493 683 491 697 455 712 449 726 455 739 439 755 451 768 469 782 459 797 486 811 511 827 511 841 538 848 567 864 575 880 632 894 610 910 629 924 644 939 639 953 629 966 595" fill="none" stroke-linejoin="round"/>
+      <g stroke="none">
+        <use href="#data-point" x="97" y="381"/>
+        <use href="#data-point" x="126" y="413"/>
+        <use href="#data-point" x="139" y="393"/>
+        <use href="#data-point" x="152" y="421"/>
+        <use href="#data-point" x="170" y="380"/>
+        <use href="#data-point" x="197" y="353"/>
+        <use href="#data-point" x="211" y="389"/>
+        <use href="#data-point" x="225" y="383"/>
+        <use href="#data-point" x="241" y="390"/>
+        <use href="#data-point" x="267" y="401"/>
+        <use href="#data-point" x="282" y="393"/>
+        <use href="#data-point" x="295" y="433"/>
+        <use href="#data-point" x="312" y="435"/>
+        <use href="#data-point" x="325" y="451"/>
+        <use href="#data-point" x="339" y="458"/>
+        <use href="#data-point" x="355" y="458"/>
+        <use href="#data-point" x="369" y="442"/>
+        <use href="#data-point" x="382" y="413"/>
+        <use href="#data-point" x="396" y="428"/>
+        <use href="#data-point" x="413" y="389"/>
+        <use href="#data-point" x="439" y="340"/>
+        <use href="#data-point" x="455" y="298"/>
+        <use href="#data-point" x="469" y="280"/>
+        <use href="#data-point" x="483" y="280"/>
+        <use href="#data-point" x="499" y="259"/>
+        <use href="#data-point" x="515" y="254"/>
+        <use href="#data-point" x="531" y="232"/>
+        <use href="#data-point" x="545" y="245"/>
+        <use href="#data-point" x="561" y="254"/>
+        <use href="#data-point" x="577" y="284"/>
+        <use href="#data-point" x="592" y="284"/>
+        <use href="#data-point" x="606" y="317"/>
+        <use href="#data-point" x="622" y="310"/>
+        <use href="#data-point" x="638" y="310"/>
+        <use href="#data-point" x="653" y="331"/>
+        <use href="#data-point" x="667" y="322"/>
+        <use href="#data-point" x="683" y="320"/>
+        <use href="#data-point" x="697" y="284"/>
+        <use href="#data-point" x="712" y="278"/>
+        <use href="#data-point" x="726" y="284"/>
+        <use href="#data-point" x="739" y="268"/>
+        <use href="#data-point" x="755" y="280"/>
+        <use href="#data-point" x="768" y="298"/>
+        <use href="#data-point" x="782" y="288"/>
+        <use href="#data-point" x="797" y="315"/>
+        <use href="#data-point" x="811" y="340"/>
+        <use href="#data-point" x="827" y="340"/>
+        <use href="#data-point" x="841" y="367"/>
+        <use href="#data-point" x="848" y="396"/>
+        <use href="#data-point" x="864" y="404"/>
+        <use href="#data-point" x="880" y="461"/>
+        <use href="#data-point" x="894" y="439"/>
+        <use href="#data-point" x="910" y="458"/>
+        <use href="#data-point" x="924" y="473"/>
+        <use href="#data-point" x="939" y="468"/>
+        <use href="#data-point" x="953" y="458"/>
+      </g>
+    </g>
+    <g id="series-a-lower">
+      <polyline class="series" fill="none" points="97 570 112 577 126 601 139 592 152 592 170 610 184 592 197 578 211 585 225 555 241 552 267 564 282 555 295 604 312 606 325 622 339 629 355 629 369 613 382 585 396 599 413 560 439 512 455 469 469 451 483 451 499 430 515 425 531 403 545 416 561 425 577 455 592 455 606 488 613 523 629 486 644 511 667 558 683 588 697 645 712 629 726 655 739 653 755 636 768 629 782 616 797 581 811 561 827 545 841 525 848 567 864 575 880 632 894 610 910 629 924 644 939 639 953 629 966 595" fill="none" stroke-linejoin="round"/>
+      <g>
+        <use href="#data-point" x="97" y="399"/>
+        <use href="#data-point" x="112" y="406"/>
+        <use href="#data-point" x="126" y="430"/>
+        <use href="#data-point" x="139" y="421"/>
+        <use href="#data-point" x="152" y="421"/>
+        <use href="#data-point" x="170" y="439"/>
+        <use href="#data-point" x="184" y="421"/>
+        <use href="#data-point" x="197" y="407"/>
+        <use href="#data-point" x="211" y="414"/>
+        <use href="#data-point" x="225" y="384"/>
+        <use href="#data-point" x="241" y="380"/>
+        <use href="#data-point" x="267" y="393"/>
+        <use href="#data-point" x="282" y="383"/>
+        <use href="#data-point" x="295" y="433"/>
+        <use href="#data-point" x="312" y="435"/>
+        <use href="#data-point" x="325" y="451"/>
+        <use href="#data-point" x="339" y="458"/>
+        <use href="#data-point" x="355" y="458"/>
+        <use href="#data-point" x="369" y="442"/>
+        <use href="#data-point" x="382" y="413"/>
+        <use href="#data-point" x="396" y="428"/>
+        <use href="#data-point" x="413" y="389"/>
+        <use href="#data-point" x="439" y="340"/>
+        <use href="#data-point" x="455" y="298"/>
+        <use href="#data-point" x="469" y="280"/>
+        <use href="#data-point" x="483" y="280"/>
+        <use href="#data-point" x="499" y="259"/>
+        <use href="#data-point" x="515" y="254"/>
+        <use href="#data-point" x="531" y="232"/>
+        <use href="#data-point" x="545" y="245"/>
+        <use href="#data-point" x="561" y="254"/>
+        <use href="#data-point" x="577" y="284"/>
+        <use href="#data-point" x="592" y="284"/>
+        <use href="#data-point" x="606" y="317"/>
+        <use href="#data-point" x="613" y="352"/>
+        <use href="#data-point" x="629" y="315"/>
+        <use href="#data-point" x="644" y="340"/>
+        <use href="#data-point" x="667" y="387"/>
+        <use href="#data-point" x="683" y="417"/>
+        <use href="#data-point" x="697" y="474"/>
+        <use href="#data-point" x="712" y="458"/>
+        <use href="#data-point" x="726" y="483"/>
+        <use href="#data-point" x="739" y="483"/>
+        <use href="#data-point" x="755" y="465"/>
+        <use href="#data-point" x="768" y="458"/>
+        <use href="#data-point" x="782" y="445"/>
+        <use href="#data-point" x="797" y="410"/>
+        <use href="#data-point" x="811" y="390"/>
+        <use href="#data-point" x="827" y="374"/>
+        <use href="#data-point" x="841" y="353"/>
+        <use href="#data-point" x="848" y="396"/>
+        <use href="#data-point" x="864" y="404"/>
+        <use href="#data-point" x="880" y="461"/>
+        <use href="#data-point" x="894" y="439"/>
+        <use href="#data-point" x="910" y="458"/>
+        <use href="#data-point" x="924" y="473"/>
+        <use href="#data-point" x="939" y="468"/>
+        <use href="#data-point" x="953" y="458"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="series-b" color="#ff563b" font-size="23">
+    <g id="series-b-series">
+      <polyline class="series" fill="none" points="97 613 112 613 126 655 139 664 152 650 170 625 184 625 197 601 211 585 225 555 241 525 254 525 267 508 282 516 295 486 312 511 325 511 339 503 355 529 369 499 382 521 396 529 413 511 428 489 439 489 455 451 469 446 483 446 499 410 515 396 531 410 545 407 561 396 577 396 592 430 606 442 613 459 622 481 629 503 644 502 667 545 683 564 697 575 712 589 726 585 739 558 755 558 768 570 782 545 797 531 811 545 827 555 841 538 848 567 864 575 880 575 894 585 910 601 924 609 939 599 953 610 966 610" fill="none" stroke="#ff563b" stroke-linejoin="round" stroke-width="1"/>
+      <g>
+        <use href="#data-point" x="97" y="442"/>
+        <use href="#data-point" x="112" y="442"/>
+        <use href="#data-point" x="126" y="483"/>
+        <use href="#data-point" x="139" y="493"/>
+        <use href="#data-point" x="152" y="479"/>
+        <use href="#data-point" x="170" y="454"/>
+        <use href="#data-point" x="184" y="454"/>
+        <use href="#data-point" x="197" y="430"/>
+        <use href="#data-point" x="211" y="414"/>
+        <use href="#data-point" x="225" y="384"/>
+        <use href="#data-point" x="241" y="353"/>
+        <use href="#data-point" x="254" y="353"/>
+        <use href="#data-point" x="267" y="337"/>
+        <use href="#data-point" x="282" y="345"/>
+        <use href="#data-point" x="295" y="315"/>
+        <use href="#data-point" x="312" y="340"/>
+        <use href="#data-point" x="325" y="340"/>
+        <use href="#data-point" x="339" y="332"/>
+        <use href="#data-point" x="355" y="358"/>
+        <use href="#data-point" x="369" y="328"/>
+        <use href="#data-point" x="382" y="350"/>
+        <use href="#data-point" x="396" y="358"/>
+        <use href="#data-point" x="413" y="340"/>
+        <use href="#data-point" x="428" y="317"/>
+        <use href="#data-point" x="439" y="317"/>
+        <use href="#data-point" x="455" y="280"/>
+        <use href="#data-point" x="469" y="275"/>
+        <use href="#data-point" x="483" y="275"/>
+        <use href="#data-point" x="499" y="239"/>
+        <use href="#data-point" x="515" y="225"/>
+        <use href="#data-point" x="531" y="239"/>
+        <use href="#data-point" x="545" y="236"/>
+        <use href="#data-point" x="561" y="225"/>
+        <use href="#data-point" x="577" y="225"/>
+        <use href="#data-point" x="592" y="259"/>
+        <use href="#data-point" x="606" y="271"/>
+        <use href="#data-point" x="613" y="288"/>
+        <use href="#data-point" x="622" y="310"/>
+        <use href="#data-point" x="629" y="332"/>
+        <use href="#data-point" x="644" y="332"/>
+        <use href="#data-point" x="667" y="374"/>
+        <use href="#data-point" x="683" y="393"/>
+        <use href="#data-point" x="697" y="404"/>
+        <use href="#data-point" x="712" y="418"/>
+        <use href="#data-point" x="726" y="414"/>
+        <use href="#data-point" x="739" y="387"/>
+        <use href="#data-point" x="755" y="387"/>
+        <use href="#data-point" x="768" y="399"/>
+        <use href="#data-point" x="782" y="374"/>
+        <use href="#data-point" x="797" y="360"/>
+        <use href="#data-point" x="811" y="374"/>
+        <use href="#data-point" x="827" y="384"/>
+        <use href="#data-point" x="841" y="367"/>
+        <use href="#data-point" x="848" y="396"/>
+        <use href="#data-point" x="864" y="404"/>
+        <use href="#data-point" x="880" y="404"/>
+        <use href="#data-point" x="894" y="414"/>
+        <use href="#data-point" x="910" y="430"/>
+        <use href="#data-point" x="924" y="438"/>
+        <use href="#data-point" x="939" y="428"/>
+        <use href="#data-point" x="953" y="439"/>
+        <use href="#data-point" x="966" y="439"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="series-c" color="#2ca02c" font-size="23">
+    <g id="series-c-series">
+      <polyline class="series" fill="none" points="97 552 112 570 126 601 139 592 152 592 170 610 184 592 197 575 211 570 225 555 241 552 267 564 282 555 295 604 312 606 325 622 339 629 355 629 369 613 382 585 396 599 413 560 439 512 455 469 469 451 483 451 499 478 515 486 531 469 545 489 561 475 577 489 592 489 606 521 613 523 629 486 644 511 667 558 683 588 697 629 712 655 726 655 739 653 755 636 768 629 782 616 797 581 811 561 827 545 833 525 841 538 848 567 864 575 880 632 894 610 910 629 924 644 939 639 953 629 966 595" fill="none" stroke="#2ca02c" stroke-linejoin="round" stroke-width="2"/>
+      <g>
+        <use href="#data-point"/>
+        <use href="#data-point" x="112" y="399"/>
+        <use href="#data-point" x="126" y="430"/>
+        <use href="#data-point" x="139" y="421"/>
+        <use href="#data-point" x="152" y="421"/>
+        <use href="#data-point" x="170" y="439"/>
+        <use href="#data-point" x="184" y="421"/>
+        <use href="#data-point" x="197" y="404"/>
+        <use href="#data-point" x="211" y="399"/>
+        <use href="#data-point" x="225" y="384"/>
+        <use href="#data-point" x="241" y="382"/>
+        <use href="#data-point" x="267" y="393"/>
+        <use href="#data-point" x="282" y="384"/>
+        <use href="#data-point" x="295" y="433"/>
+        <use href="#data-point" x="312" y="435"/>
+        <use href="#data-point" x="325" y="451"/>
+        <use href="#data-point" x="339" y="458"/>
+        <use href="#data-point" x="355" y="458"/>
+        <use href="#data-point" x="369" y="442"/>
+        <use href="#data-point" x="382" y="414"/>
+        <use href="#data-point" x="396" y="428"/>
+        <use href="#data-point" x="413" y="389"/>
+        <use href="#data-point" x="439" y="340"/>
+        <use href="#data-point" x="455"/>
+        <use href="#data-point" x="469" y="280"/>
+        <use href="#data-point" x="483" y="280"/>
+        <use href="#data-point" x="499" y="307"/>
+        <use href="#data-point" x="515" y="315"/>
+        <use href="#data-point" x="531" y="298"/>
+        <use href="#data-point" x="545" y="318"/>
+        <use href="#data-point" x="561" y="304"/>
+        <use href="#data-point" x="577" y="318"/>
+        <use href="#data-point" x="592" y="318"/>
+        <use href="#data-point" x="606" y="350"/>
+        <use href="#data-point" x="613" y="352"/>
+        <use href="#data-point" x="629" y="315"/>
+        <use href="#data-point" x="644" y="340"/>
+        <use href="#data-point" x="667" y="387"/>
+        <use href="#data-point" x="683" y="417"/>
+        <use href="#data-point" x="697" y="458"/>
+        <use href="#data-point" x="712" y="483"/>
+        <use href="#data-point" x="726" y="483"/>
+        <use href="#data-point" x="739" y="482"/>
+        <use href="#data-point" x="755" y="465"/>
+        <use href="#data-point" x="768" y="458"/>
+        <use href="#data-point" x="782" y="445"/>
+        <use href="#data-point" x="797" y="410"/>
+        <use href="#data-point" x="811" y="389"/>
+        <use href="#data-point" x="827" y="374"/>
+        <use href="#data-point" x="833" y="353"/>
+        <use href="#data-point" x="841" y="367"/>
+        <use href="#data-point" x="848" y="396"/>
+        <use href="#data-point" x="864" y="404"/>
+        <use href="#data-point" x="880" y="461"/>
+        <use href="#data-point" x="894" y="439"/>
+        <use href="#data-point" x="910" y="458"/>
+        <use href="#data-point" x="924" y="473"/>
+        <use href="#data-point" x="939" y="468"/>
+        <use href="#data-point" x="953" y="458"/>
+        <use href="#data-point" x="963" y="459"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="sensor-a" color="#1f77b4" font-size="23">
+    <g id="sensor-a-series">
+      <polyline class="series" fill="none" stroke-linejoin="round" points="97 552 112 570 126 601 139 592 152 592 170 610 184 592 197 575 211 585 225 555 241 552 267 564 282 555 295 604 312 606 325 622 339 629 355 629 369 613 382 585 396 599 413 560 439 512 455 469 469 451 483 451 499 430 515 430 531 403 545 416 561 425 577 455 592 455 606 488 622 481 629 503 644 511 667 558 683 588 697 629 712 655 726 655 739 653 755 636 768 629 782 616 797 581 811 561 827 545 833 525 841 538 848 567 864 575 880 632 894 610 910 629 924 644 939 639 953 629 966 595" fill="none" stroke="#1f77b4" stroke-linejoin="round" stroke-width="1"/>
+      <g>
+        <use href="#data-point" x="97" y="381"/>
+        <use href="#data-point" x="112" y="399"/>
+        <use href="#data-point" x="126" y="430"/>
+        <use href="#data-point" x="139" y="421"/>
+        <use href="#data-point" x="152" y="421"/>
+        <use href="#data-point" x="170" y="439"/>
+        <use href="#data-point" x="184" y="421"/>
+        <use href="#data-point" x="197" y="404"/>
+        <use href="#data-point" x="211" y="414"/>
+        <use href="#data-point" x="225" y="384"/>
+        <use href="#data-point" x="241" y="380"/>
+        <use href="#data-point" x="267" y="393"/>
+        <use href="#data-point" x="282" y="384"/>
+        <use href="#data-point" x="295" y="433"/>
+        <use href="#data-point" x="312" y="435"/>
+        <use href="#data-point" x="325" y="451"/>
+        <use href="#data-point" x="339" y="458"/>
+        <use href="#data-point" x="355" y="458"/>
+        <use href="#data-point" x="369" y="442"/>
+        <use href="#data-point" x="382" y="414"/>
+        <use href="#data-point" x="396" y="428"/>
+        <use href="#data-point" x="413" y="389"/>
+        <use href="#data-point" x="439" y="340"/>
+        <use href="#data-point" x="455" y="298"/>
+        <use href="#data-point" x="469" y="280"/>
+        <use href="#data-point" x="483" y="280"/>
+        <use href="#data-point" x="499" y="259"/>
+        <use href="#data-point" x="515" y="259"/>
+        <use href="#data-point" x="531" y="232"/>
+        <use href="#data-point" x="545" y="245"/>
+        <use href="#data-point" x="561" y="254"/>
+        <use href="#data-point" x="577" y="284"/>
+        <use href="#data-point" x="592" y="284"/>
+        <use href="#data-point" x="606" y="317"/>
+        <use href="#data-point" x="622" y="310"/>
+        <use href="#data-point" x="629" y="332"/>
+        <use href="#data-point" x="644" y="340"/>
+        <use href="#data-point" x="667" y="387"/>
+        <use href="#data-point" x="683" y="417"/>
+        <use href="#data-point" x="697" y="428"/>
+        <use href="#data-point" x="712" y="458"/>
+        <use href="#data-point" x="726" y="458"/>
+        <use href="#data-point" x="739" y="451"/>
+        <use href="#data-point" x="755" y="435"/>
+        <use href="#data-point" x="768" y="458"/>
+        <use href="#data-point" x="782" y="445"/>
+        <use href="#data-point" x="797" y="410"/>
+        <use href="#data-point" x="811" y="390"/>
+        <use href="#data-point" x="827" y="374"/>
+        <use href="#data-point" x="833" y="353"/>
+        <use href="#data-point" x="841" y="377"/>
+        <use href="#data-point" x="848" y="396"/>
+        <use href="#data-point" x="864" y="404"/>
+        <use href="#data-point" x="880" y="461"/>
+        <use href="#data-point" x="894" y="439"/>
+        <use href="#data-point" x="910" y="458"/>
+        <use href="#data-point" x="924" y="473"/>
+        <use href="#data-point" x="939" y="468"/>
+        <use href="#data-point" x="953" y="458"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="sensor-b" color="#ff563b" font-size="23">
+    <g id="sensor-b-series">
+      <polyline class="series" fill="none" stroke-linejoin="round" points="97 570 112 570 126 613 139 655 152 655 170 625 184 625 197 601 211 585 225 555 241 525 254 519 267 508 282 516 295 486 312 511 325 511 339 503 355 529 369 499 382 521 396 529 413 511 428 489 439 489 455 451 469 446 483 446 499 410 515 396 531 403 545 407 555 396 561 396 577 396 592 396 606 433 613 442 622 461 629 503 644 511 667 555 683 588 697 588 712 588 726 588 739 555 755 555 768 570 782 545 797 531 811 545 827 555 833 525 841 538 848 567 864 575 880 575 894 585 910 601 924 609 939 599 953 610 966 610" fill="none" stroke="#ff563b" stroke-linejoin="round" stroke-width="1"/>
+      <g>
+        <use href="#data-point" x="97" y="399"/>
+        <use href="#data-point" x="112" y="399"/>
+        <use href="#data-point" x="126" y="442"/>
+        <use href="#data-point" x="139" y="483"/>
+        <use href="#data-point" x="152" y="483"/>
+        <use href="#data-point" x="170" y="454"/>
+        <use href="#data-point" x="184" y="454"/>
+        <use href="#data-point" x="197" y="430"/>
+        <use href="#data-point" x="211" y="414"/>
+        <use href="#data-point" x="225" y="384"/>
+        <use href="#data-point" x="241" y="353"/>
+        <use href="#data-point" x="254" y="348"/>
+        <use href="#data-point" x="267" y="337"/>
+        <use href="#data-point" x="282" y="345"/>
+        <use href="#data-point" x="295" y="315"/>
+        <use href="#data-point" x="312" y="340"/>
+        <use href="#data-point" x="325" y="340"/>
+        <use href="#data-point" x="339" y="332"/>
+        <use href="#data-point" x="355" y="358"/>
+        <use href="#data-point" x="369" y="328"/>
+        <use href="#data-point" x="382" y="350"/>
+        <use href="#data-point" x="396" y="358"/>
+        <use href="#data-point" x="413" y="340"/>
+        <use href="#data-point" x="428" y="318"/>
+        <use href="#data-point" x="439" y="318"/>
+        <use href="#data-point" x="455" y="280"/>
+        <use href="#data-point" x="469" y="275"/>
+        <use href="#data-point" x="483" y="275"/>
+        <use href="#data-point" x="499" y="239"/>
+        <use href="#data-point" x="515" y="228"/>
+        <use href="#data-point" x="531" y="232"/>
+        <use href="#data-point" x="545" y="235"/>
+        <use href="#data-point" x="555" y="225"/>
+        <use href="#data-point" x="561" y="225"/>
+        <use href="#data-point" x="577" y="225"/>
+        <use href="#data-point" x="592" y="245"/>
+        <use href="#data-point" x="606" y="262"/>
+        <use href="#data-point" x="613" y="280"/>
+        <use href="#data-point" x="622" y="310"/>
+        <use href="#data-point" x="629" y="340"/>
+        <use href="#data-point" x="644" y="340"/>
+        <use href="#data-point" x="667" y="384"/>
+        <use href="#data-point" x="683" y="417"/>
+        <use href="#data-point" x="697" y="417"/>
+        <use href="#data-point" x="712" y="417"/>
+        <use href="#data-point" x="726" y="417"/>
+        <use href="#data-point" x="739" y="384"/>
+        <use href="#data-point" x="755" y="384"/>
+        <use href="#data-point" x="768" y="399"/>
+        <use href="#data-point" x="782" y="374"/>
+        <use href="#data-point" x="797" y="360"/>
+        <use href="#data-point" x="811" y="374"/>
+        <use href="#data-point" x="827" y="384"/>
+        <use href="#data-point" x="833" y="355"/>
+        <use href="#data-point" x="841" y="367"/>
+        <use href="#data-point" x="848" y="396"/>
+        <use href="#data-point" x="864" y="404"/>
+        <use href="#data-point" x="880" y="404"/>
+        <use href="#data-point" x="894" y="404"/>
+        <use href="#data-point" x="910" y="430"/>
+        <use href="#data-point" x="924" y="438"/>
+        <use href="#data-point" x="939" y="428"/>
+        <use href="#data-point" x="953" y="438"/>
+        <use href="#data-point" x="966" y="438"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="titles" fill="#1f77b4" font-family="Arial, Helvetica, sans-serif" font-size="23">
+    <text x="45" y="231" font-size="40" data-ocr="Sensor readings">Sensor readings</text>
+    <g id="rank-labels" font-size="20" text-anchor="end">
+      <text x="61" y="320" data-ocr="100">100</text>
+      <text x="50" y="399" data-ocr="80">80</text>
+      <text x="50" y="479" data-ocr="60">60</text>
+      <text x="50" y="555" data-ocr="40">40</text>
+      <text x="50" y="632" data-ocr="20">20</text>
+      <text x="37" y="710" data-ocr="0">0</text>
+    </g>
+    <g id="series-labels" font-size="26" text-anchor="middle">
+      <text x="200" y="773" data-ocr="Series A">Series A</text>
+      <text x="445" y="773" fill="#ff563b" data-ocr="Series B">Series B</text>
+      <text x="696" y="773" fill="#1f9d2a" data-ocr="Series C">Series C</text>
+    </g>
+  </g>
+</svg>

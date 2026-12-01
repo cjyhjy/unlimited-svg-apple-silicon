@@ -1,0 +1,16 @@
+{
+  "baidu": {
+    "xml_valid": true,
+    "rendered": true,
+    "full_canvas_rgb_similarity": 0.9971255660057068,
+    "svg_retokenized_length": 137
+  },
+  "mlx-vlm": {
+    "xml_valid": true,
+    "rendered": true,
+    "full_canvas_rgb_similarity": 0.9982625246047974,
+    "svg_retokenized_length": 137,
+    "processor": "UnlimitedSVGProcessor",
+    "tokens": 138
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#ffffff" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="rectangle">
+    <path fill="#216d8d" d="M108 332H422V660H108Z"/>
+  </g>
+  <g id="circle">
+    <path fill="#e96540" d="M862 494A164 164 0 1 1 532 494 164 164 0 1 1 862 494Z"/>
+  </g>
+</svg>

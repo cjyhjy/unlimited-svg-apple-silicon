@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <circle id="sensor-point" r="4" fill="#287b9f" cy="171"/>
+    <circle id="reading-point" r="4" fill="#f36b4b" cy="171"/>
+  </defs>
+  <g id="background">
+    <path d="M0 171H1024V853H0Z" fill="#fff"/>
+  </g>
+  <g id="grid" fill="none" stroke="#d5e2eb" stroke-width="1">
+    <path d="M92 313H983M92 391H983M92 469H983M92 548H983M92 626H983M92 704H983"/>
+  </g>
+  <g id="sensor-a-series" stroke-linejoin="round" stroke-linecap="round" font-size="22">
+    <path d="M97 571 126 602 154 584 183 612 212 576 240 550 269 465 297 407 310 419 325 388 353 385 382 448 396 432 410 454 424 454 443 500 466 515 495 475 524 492 539 470 553 492 567 475 581 491 595 490 610 523 623 508 642 550 666 589 695 646 708 626 723 658 737 656 756 637 780 620 799 576 823 550 837 504 852 523 876 504 895 478 908 477 927 500 951 507 965 505" fill="none" stroke="#2b8b50" stroke-width="4"/>
+    <g id="sensor-a-samples">
+      <use href="#sensor-point" x="97" y="401"/>
+      <use href="#sensor-point" x="126" y="431"/>
+      <use href="#sensor-point" x="154" y="413"/>
+      <use href="#sensor-point" x="183" y="441"/>
+      <use href="#sensor-point" x="212" y="405"/>
+      <use href="#sensor-point" x="240" y="379"/>
+      <use href="#sensor-point" x="269" y="294"/>
+      <use href="#sensor-point" x="297" y="236"/>
+      <use href="#sensor-point" x="310" y="248"/>
+      <use href="#sensor-point" x="325" y="217"/>
+      <use href="#sensor-point" x="353" y="214"/>
+      <use href="#sensor-point" x="382" y="277"/>
+      <use href="#sensor-point" x="396" y="261"/>
+      <use href="#sensor-point" x="410" y="284"/>
+      <use href="#sensor-point" x="424" y="284"/>
+      <use href="#sensor-point" x="443" y="329"/>
+      <use href="#sensor-point" x="466" y="344"/>
+      <use href="#sensor-point" x="495" y="304"/>
+      <use href="#sensor-point" x="524" y="321"/>
+      <use href="#sensor-point" x="539" y="300"/>
+      <use href="#sensor-point" x="553" y="321"/>
+      <use href="#sensor-point" x="567" y="304"/>
+      <use href="#sensor-point" x="581" y="320"/>
+      <use href="#sensor-point" x="595" y="320"/>
+      <use href="#sensor-point" x="610" y="352"/>
+      <use href="#sensor-point" x="623" y="337"/>
+      <use href="#sensor-point" x="642" y="379"/>
+      <use href="#sensor-point" x="666" y="418"/>
+      <use href="#sensor-point" x="695" y="475"/>
+      <use href="#sensor-point" x="708" y="455"/>
+      <use href="#sensor-point" x="723" y="487"/>
+      <use href="#sensor-point" x="737" y="485"/>
+      <use href="#sensor-point" x="756" y="466"/>
+      <use href="#sensor-point" x="780" y="449"/>
+      <use href="#sensor-point" x="799" y="405"/>
+      <use href="#sensor-point" x="823" y="379"/>
+      <use href="#sensor-point" x="837" y="333"/>
+      <use href="#sensor-point" x="852" y="352"/>
+      <use href="#sensor-point" x="876" y="333"/>
+      <use href="#sensor-point" x="895" y="307"/>
+      <use href="#sensor-point" x="908" y="307"/>
+      <use href="#sensor-point" x="927" y="329"/>
+      <use href="#sensor-point" x="951" y="336"/>
+    </g>
+  </g>
+  <g id="sensor-b-series" stroke-linejoin="round" stroke-linecap="round" font-size="22">
+    <path id="sensor-b-series" d="M97 553 126 580 140 565 154 584 168 550 183 533 196 526 212 562 226 553 240 526 254 522 269 507 284 515 297 484 310 511 325 509 339 504 353 530 368 500 382 520 396 531 410 518 424 491 438 490 452 454 466 444 480 445 495 412 508 404 522 395 536 400 550 416 564 421 579 452 593 452 607 464 621 500 635 500 649 522 666 559 680 575 695 585 708 592 723 588 737 559 751 558 765 575 780 550 794 530 808 540 823 559 837 536 851 570 865 580 880 625 894 614 908 630 922 648 936 642 951 633 965 599" fill="none" stroke="#287b9f" stroke-width="4"/>
+    <g id="sensor-b-samples">
+      <use href="#sensor-point" x="97" y="382"/>
+      <use href="#sensor-point" x="240" y="355"/>
+      <use href="#sensor-point" x="254" y="352"/>
+      <use href="#sensor-point" x="269" y="336"/>
+      <use href="#sensor-point" x="284" y="344"/>
+      <use href="#sensor-point" x="297" y="313"/>
+      <use href="#sensor-point" x="310" y="340"/>
+      <use href="#sensor-point" x="325" y="339"/>
+      <use href="#sensor-point" x="339" y="333"/>
+      <use href="#sensor-point" x="353" y="359"/>
+      <use href="#sensor-point" x="368" y="329"/>
+      <use href="#sensor-point" x="382" y="349"/>
+      <use href="#sensor-point" x="396" y="360"/>
+      <use href="#sensor-point" x="410" y="347"/>
+      <use href="#sensor-point" x="438" y="320"/>
+      <use href="#sensor-point" x="452" y="284"/>
+      <use href="#sensor-point" x="466" y="273"/>
+      <use href="#sensor-point" x="480" y="274"/>
+      <use href="#sensor-point" x="495" y="241"/>
+      <use href="#sensor-point" x="508" y="233"/>
+      <use href="#sensor-point" x="522" y="225"/>
+      <use href="#sensor-point" x="536" y="229"/>
+      <use href="#sensor-point" x="550" y="245"/>
+      <use href="#sensor-point" x="564" y="251"/>
+      <use href="#sensor-point" x="579" y="281"/>
+      <use href="#sensor-point" x="593" y="281"/>
+      <use href="#sensor-point" x="607" y="293"/>
+      <use href="#sensor-point" x="621" y="329"/>
+      <use href="#sensor-point" x="635" y="329"/>
+      <use href="#sensor-point" x="649" y="352"/>
+      <use href="#sensor-point" x="666" y="388"/>
+      <use href="#sensor-point" x="680" y="404"/>
+      <use href="#sensor-point" x="695" y="414"/>
+      <use href="#sensor-point" x="708" y="421"/>
+      <use href="#sensor-point" x="723" y="417"/>
+      <use href="#sensor-point" x="737" y="388"/>
+      <use href="#sensor-point" x="751" y="387"/>
+      <use href="#sensor-point" x="765" y="404"/>
+      <use href="#sensor-point" x="780" y="379"/>
+      <use href="#sensor-point" x="794" y="359"/>
+      <use href="#sensor-point" x="808" y="370"/>
+      <use href="#sensor-point" x="823" y="388"/>
+      <use href="#sensor-point" x="837" y="365"/>
+      <use href="#sensor-point" x="851" y="399"/>
+      <use href="#sensor-point" x="865" y="410"/>
+      <use href="#sensor-point" x="880" y="454"/>
+      <use href="#sensor-point" x="894" y="443"/>
+      <use href="#sensor-point" x="908" y="459"/>
+      <use href="#sensor-point" x="922" y="477"/>
+      <use href="#sensor-point" x="936" y="471"/>
+      <use href="#sensor-point" x="951" y="462"/>
+    </g>
+  </g>
+  <g id="series-bracket" fill="none" stroke="#f36b4b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M97 616 111 616 126 658 140 667 154 651 168 628 183 628 196 600 212 585 226 555 240 528 254 522 269 507 284 515 297 484 310 511 325 509 339 504 353 530 368 500 382 520 396 531 410 518 424 491 438 490 452 454 466 444 480 445 495 407 508 395 522 404 536 396 550 395 564 388 579 428 593 438 607 459 621 500 635 500 649 530 666 558 680 570 695 581 708 592 723 589 737 559 751 558 765 575 780 550 794 530 808 540 823 559 837 536 851 550 865 567 880 585 894 584 908 600 922 616 936 603 951 614 965 612"/>
+  </g>
+  <g id="sensor-labels" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="22">
+    <text x="45" y="231" font-size="40" fill="#1c2e3e" data-ocr="Sensor readings">Sensor readings</text>
+    <g id="value-labels" font-size="22" fill="#2c4050" text-anchor="end">
+      <text x="63" y="320" data-ocr="100">100</text>
+      <text x="50" y="399" data-ocr="80">80</text>
+      <text x="50" y="477" data-ocr="60">60</text>
+      <text x="50" y="555" data-ocr="40">40</text>
+      <text x="50" y="633" data-ocr="20">20</text>
+      <text x="37" y="711" data-ocr="0">0</text>
+    </g>
+    <g id="series-labels" font-size="30" text-anchor="middle">
+      <text x="199" y="773" fill="#287b9f" data-ocr="Series A">Series A</text>
+      <text x="446" y="773" fill="#f36b4b" data-ocr="Series B">Series B</text>
+      <text x="695" y="773" fill="#2c8c50" data-ocr="Series C">Series C</text>
+    </g>
+  </g>
+</svg>

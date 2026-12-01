@@ -1,0 +1,18 @@
+[
+  {
+    "repository": "deepseek-ai/DeepSeek-OCR",
+    "revision": "9f30c71f441d010e5429c532364a86705536c53a",
+    "tensor_count": 2710,
+    "shared_names": 2710,
+    "same_shape": 2710,
+    "tokenizer_sha256": "a02f8fd5228c90256bb4f6554c34a579d48f909e5beb232dc4afad870b55a8b4"
+  },
+  {
+    "repository": "baidu/Unlimited-OCR",
+    "revision": "17613a82366d5139300f00cf8984aef90dbfe57f",
+    "tensor_count": 2710,
+    "shared_names": 2710,
+    "same_shape": 2710,
+    "tokenizer_sha256": "a02f8fd5228c90256bb4f6554c34a579d48f909e5beb232dc4afad870b55a8b4"
+  }
+]
