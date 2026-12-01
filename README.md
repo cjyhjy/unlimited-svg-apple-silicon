@@ -4,6 +4,8 @@ Generate editable SVG locally from a raster image using Baidu's released 3.34B-p
 
 [中文指南](README.zh-CN.md) · [Measured results](BENCHMARK.md) · [Architecture, sources and code review](ARCHITECTURE.md) · [Local contribution drafts](contributions/README.md)
 
+[Download BF16 weights](https://huggingface.co/cjyhjy/Unlimited-SVG-MLX-BF16)
+
 ![Eight inputs and their locally generated SVGs](benchmarks/comparison.jpg)
 
 [Open the astronaut SVG](benchmarks/outputs/mlx-bf16/natural.svg) · 278 vector paths, generated locally on an Apple M5 Pro.
@@ -24,6 +26,15 @@ uv pip install --python .venv-native/bin/python -r requirements-mlx.txt
 ```
 
 Open `runs/first/geometry/output.svg`. Alongside it are the raw text, token IDs, rendered PNG and timing/validity JSON. Each invocation uses a fresh output path. Direct source loading performs strict conversion in memory. The native interpreter needs neither PyTorch nor CUDA. Transparent input is composited onto white before aspect-preserving gray padding. Output uses the padded square canvas coordinates.
+
+
+To use the preconverted checkpoint, run the following after installing the native requirements:
+
+```sh
+.venv-native/bin/hf download cjyhjy/Unlimited-SVG-MLX-BF16 --local-dir models/hub-bf16
+.venv-native/bin/python -m unlimited_svg.run benchmarks/reference/logo.png \
+  --model models/hub-bf16 --device mlx --precision bf16 --pipeline --cache-mib 512 --out runs/hub-logo
+```
 
 ## Convert once and reload
 

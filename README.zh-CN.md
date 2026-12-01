@@ -4,6 +4,8 @@
 
 [真实基准](BENCHMARK.md) · [架构和远程代码审查](ARCHITECTURE.md) · [任务验收](TASKS.md) · [贡献草稿](contributions/README.md)
 
+[下载 BF16 权重](https://huggingface.co/cjyhjy/Unlimited-SVG-MLX-BF16)
+
 ![八组原图与本机生成的 SVG](benchmarks/comparison.jpg)
 
 [打开宇航员 SVG](benchmarks/outputs/mlx-bf16/natural.svg) · M5 Pro 本机生成，共 278 条矢量路径。
@@ -26,6 +28,15 @@ uv pip install --python .venv-native/bin/python -r requirements-mlx.txt
 结果在 `runs/first/geometry/`。output.svg 是通过 XML 检查的向量图，render.png 是实际渲染，raw.txt 保留原始生成，即使输出不完整也可检查。metrics.json 记录终止原因、内存、耗时和相似度。输出坐标对应带填充的方形画布。每次推理指定新的输出目录。
 
 ## 转换与精度
+
+安装原生环境依赖后，可以直接下载已转换的 BF16 权重并运行：
+
+```sh
+.venv-native/bin/hf download cjyhjy/Unlimited-SVG-MLX-BF16 --local-dir models/hub-bf16
+.venv-native/bin/python -m unlimited_svg.run benchmarks/reference/logo.png \
+  --model models/hub-bf16 --device mlx --precision bf16 --pipeline --cache-mib 512 --out runs/hub-logo
+```
+
 
 推荐的完整精度配置可预先转换一次，后续直接加载：
 
